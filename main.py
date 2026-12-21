@@ -55,16 +55,16 @@ MIN_BUY_SELL_RATIO_NUM = 3            # buys >= 1.5 * sells  <=>  2*buys >= 3*se
 MIN_HOLDERS = 25
 MAX_TOP10_SHARE = 0.50
 MAX_CREATOR_SHARE = 0.10
-MIN_LIQUIDITY_LAMPORTS = 6 * SOL
+MIN_LIQUIDITY_LAMPORTS = 10 * SOL
 MIN_MCAP_SOL = 35.0
 MAX_MCAP_SOL = 400.0
-STOP_RATIO = -0.15
+STOP_RATIO = -0.12
 TAKE_PROFIT_RATIO = 0.30
 TRAIL_ARM_RATIO = 0.40
 TRAIL_DROP = 0.30
 EMERGENCY_DROP = 0.25
 TOP10_JUMP = 0.10
-TIME_STOP_SLOTS = 1200                # 8 min
+TIME_STOP_SLOTS = 600                 # 4 min
 MAX_STRATEGY_POSITIONS = 3
 MAX_ENTRIES = 60
 PAUSE_LOSS_LAMPORTS = 1_500_000_000   # 1.5 SOL realized loss
@@ -394,7 +394,7 @@ class FlowGuard:
         if price <= 0:
             return False
         price_long = st.price_at(now - WIN_LONG)
-        if price_long is None or price < price_long * 1.15:
+        if price_long is None or price < price_long * 1.25:
             return False
         price_short = st.price_at(now - WIN_SHORT)
         if price_short is not None and price > price_short * 2.0:
