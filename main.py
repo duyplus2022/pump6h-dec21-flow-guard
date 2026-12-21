@@ -43,23 +43,23 @@ import makefun_bot  # noqa: E402
 SOL = makefun_bot.LAMPORTS_PER_SOL
 
 # --- strategy constants (slots at ~0.4 s per slot) ---
-STAKE_LAMPORTS = 120_000_000          # 0.12 SOL
+STAKE_LAMPORTS = 80_000_000           # 0.08 SOL
 MIN_STAKE_LAMPORTS = 50_000_000       # skip entries the size cap shrinks below 0.05 SOL
 PROBE_LAMPORTS = 20_000_000           # 0.02 SOL gate probes
 MIN_AGE_SLOTS = 225                   # 90 s
 MAX_AGE_SLOTS = 3750                  # 1500 s
 WIN_SHORT = 150                       # 60 s
 WIN_LONG = 450                        # 3 min
-MIN_BUYS_SHORT = 10
+MIN_BUYS_SHORT = 14
 MIN_BUY_SELL_RATIO_NUM = 3            # buys >= 1.5 * sells  <=>  2*buys >= 3*sells
-MIN_HOLDERS = 25
+MIN_HOLDERS = 35
 MAX_TOP10_SHARE = 0.50
 MAX_CREATOR_SHARE = 0.10
 MIN_LIQUIDITY_LAMPORTS = 10 * SOL
 MIN_MCAP_SOL = 35.0
 MAX_MCAP_SOL = 400.0
 STOP_RATIO = -0.12
-TAKE_PROFIT_RATIO = 0.30
+TAKE_PROFIT_RATIO = 0.25
 TRAIL_ARM_RATIO = 0.40
 TRAIL_DROP = 0.30
 EMERGENCY_DROP = 0.25
